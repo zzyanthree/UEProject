@@ -1,0 +1,19 @@
+# 虚幻引擎缓存/编译产物
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+*.sln
+*.suo
+*.VC.db
+*.sdf
+
+# 烘焙/缓存文件
+*_BuiltData.uasset
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
